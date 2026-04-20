@@ -1,7 +1,6 @@
 import pandas as pd
 import streamlit as st
 import plotly.express as px
-import os
 
 #あと入れたい要素
 #人ごとにdataframeを変える
@@ -72,7 +71,7 @@ with tab3:
             )
             st.write(f'読んだ冊数　:　{read_books}冊　/　{all_books}冊')
             fig.update_traces(sort = False)
-            st.plotly_chart(fig,use_container_width=True,key=f"pie_{gn}")
+            st.plotly_chart(fig,width="stretch",key=f"pie_{gn}")
             with st.expander('読んだ本/読んでいない本を見る'):
                 col1,col2 = st.columns(2)
                 with col1:
